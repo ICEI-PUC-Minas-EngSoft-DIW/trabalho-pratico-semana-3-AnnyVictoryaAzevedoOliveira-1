@@ -7,7 +7,7 @@
 body {
   font-family: 'Trebuchet MS', sans-serif;
   line-height: 1.6;
-  background: #121212 url('/public/imagens/fundo.jpg') no-repeat center center fixed;
+  background: #121212 url('/public/fundo.jpg') no-repeat center center fixed;
   background-size: cover;
   color: #f4f4f4;
 }
