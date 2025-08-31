@@ -1,3 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 body {
-    background-color: aquamarine;
+  font-family: 'Trebuchet MS', sans-serif;
+  line-height: 1.6;
+  background: #121212 url('/public/imagens/fundo.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #f4f4f4;
+}
+
+.header {
+  background: rgba(20, 20, 20, 0.9);
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 2px solid #9d4edd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.6);
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #e0aaff;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #9d4edd;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.menu a:hover {
+  background: #9d4edd;
+  color: #fff;
+}
+
+
+.conteudo {
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  color: #ba61fe;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  border-bottom: 2px solid #9d4edd;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.artigo {
+  margin-bottom: 30px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(30, 30, 30, 0.85);
+  border: 1px solid #9d4edd;
+  box-shadow: 0 0 15px rgba(157, 78, 221, 0.4);
+}
+
+.artigo h3 {
+  color: #d181ff;
+  margin-bottom: 10px;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input, form textarea, form button {
+  padding: 12px;
+  border: 1px solid #9d4edd;
+  border-radius: 8px;
+  background: #1e1e1e;
+  color: #f4f4f4;
+}
+
+form textarea {
+  resize: vertical;
+}
+
+form button {
+  background: linear-gradient(90deg, #7b2cbf, #9d4edd);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: linear-gradient(90deg, #9d4edd, #c77dff);
+}
+
+
+img {
+  max-width: 100%;
+  border-radius: 12px;
+  margin-top: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+}
+
+.footer {
+  background: rgba(20, 20, 20, 0.9);
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  border-top: 2px solid #9d4edd;
+  color: #ddd;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .menu ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .conteudo {
+    padding: 20px;
+  }
+
+  section h2 {
+    font-size: 1.4rem;
+  }
+}
+
+.discord-section {
+  background: #1e1e2f;
+  color: #f5f5f5;
+  text-align: center;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 800px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+.discord-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #7289da; /* cor do Discord */
+}
+
+.discord-section p {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.discord-btn {
+  display: inline-block;
+  background: #7289da;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 0.8rem 1.6rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.discord-btn:hover {
+  background: #5b6eae;
+  transform: scale(1.05);
+  }
+
+  .saiba_mais{
+    color:#ee3573;
 }
